@@ -16,11 +16,14 @@ export default function Nav() {
 
   return (
     <header className="border-b border-gray-200 bg-white">
-      <div className="max-w-4xl mx-auto px-4 h-14 flex items-center justify-between">
-        <Link href="/" className="text-base font-semibold text-indigo-600 tracking-tight">
+      <div className="max-w-4xl mx-auto px-4 py-3 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between sm:h-14 sm:py-0">
+        <Link
+          href="/"
+          className="text-base font-semibold text-indigo-600 tracking-tight"
+        >
           AI Task Manager
         </Link>
-        <nav className="flex items-center gap-6">
+        <nav className="flex flex-wrap items-center gap-x-5 gap-y-2">
           {links.map((link) => (
             <Link
               key={link.href}
